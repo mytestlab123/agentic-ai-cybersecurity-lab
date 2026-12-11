@@ -134,7 +134,7 @@ one typed package advisory, discovers the tagged lab server without asking for
 an EC2 ID, checks the package through SSM, and waits for explicit approval
 before the one-package update. No reboot is requested. The older Inspector CSV
 route remains available under the technical panel. The GovTech PlatformAI
-handoff is consumed through the sibling `govtechai` repository's `gtx`
+handoff is consumed through the sibling `private-sibling-repo` repository's `gtx`
 launcher, never through a key in this repository.
 
 The operator-facing multi-source POC is documented in

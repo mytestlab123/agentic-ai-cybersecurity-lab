@@ -83,7 +83,7 @@ the SecCop live panel is read-only until the human approval button is used.
 ## GovTech model boundary
 
 The optional hosted-model session uses the GovTech handoff in the sibling
-`govtechai` repository:
+`private-sibling-repo` repository:
 
 ```bash
 gtx check
